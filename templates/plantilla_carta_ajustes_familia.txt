@@ -1,0 +1,24 @@
+[Nombre del/la apoderado/a]
+[Dirección]
+[Correo electrónico]
+[Teléfono]
+[Fecha]
+
+A: [Nombre del establecimiento educacional]
+Att: [Director/a] – [Profesor/a jefe] – Equipo PIE
+
+Junto con saludar, por medio de la presente solicito formalmente la implementación de ajustes razonables para mi hijo/a [Nombre del estudiante], quien cuenta con diagnóstico/sospecha de condición del espectro autista (TEA).
+
+De acuerdo con la Ley N.º 21.545 (Ley TEA) y la Ley N.º 20.422, solicito considerar los siguientes apoyos:
+
+- [Ejemplo] Flexibilización de tiempos de evaluación.
+- [Ejemplo] Entrega de instrucciones por escrito y con apoyos visuales.
+- [Ejemplo] Uso de un espacio calmo cuando exista sobrecarga sensorial.
+
+Agradezco desde ya su disposición para coordinar una reunión y construir en conjunto un plan de manejo individual que beneficie el bienestar y aprendizaje de mi hijo/a.
+
+Atentamente,
+
+[Firma]
+[Nombre]
+[RUN]

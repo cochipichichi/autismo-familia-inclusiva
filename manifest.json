@@ -1,0 +1,9 @@
+{
+  "name": "Autismo en la Familia – Chile",
+  "short_name": "AutismoFamilia",
+  "start_url": "index.html",
+  "display": "standalone",
+  "background_color": "#121212",
+  "theme_color": "#00bfa5",
+  "icons": []
+}

@@ -1,0 +1,227 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title data-i18n="site_title">Autismo en la Familia – Chile</title>
+  <meta name="description"
+        content="Sitio con información legal, herramientas prácticas y recursos 3D/AR/VR para apoyar a personas autistas y sus familias en Chile." />
+  <link rel="manifest" href="manifest.json" />
+  <link rel="stylesheet" href="assets/css/style.css" />
+  <script>
+    if ("serviceWorker" in navigator) {
+      window.addEventListener("load", () => {
+        navigator.serviceWorker.register("service-worker.js").catch(console.error);
+      });
+    }
+  </script>
+  <script type="module" src="https://unpkg.com/@google/model-viewer/dist/model-viewer.min.js"></script>
+</head>
+<body class="theme-dark">
+  <header class="top-bar">
+    <div class="logo">
+      <span class="logo-mark">🧩</span>
+      <div class="logo-text">
+        <span class="logo-title" data-i18n="logo_title">Autismo en la Familia</span>
+        <span class="logo-subtitle" data-i18n="logo_subtitle">Chile · Inclusión · Derechos · Apoyos</span>
+      </div>
+    </div>
+    <div class="inclusive-controls-wrapper">
+      <div class="inclusive-controls" aria-label="Controles de accesibilidad">
+        <button id="btn-theme" type="button" data-i18n="btn_theme">🌓 Tema</button>
+        <button id="btn-font-inc" type="button" data-i18n="btn_font_inc">A+</button>
+        <button id="btn-font-dec" type="button" data-i18n="btn_font_dec">A−</button>
+        <button id="btn-voice" type="button" data-i18n="btn_voice">🗣️ Narrador</button>
+        <button id="btn-calm" type="button" data-i18n="btn_calm">🧠 Modo calmo</button>
+        <button id="btn-lang" type="button" data-i18n="btn_lang">🌐 Idioma</button>
+        <button id="btn-search" type="button" data-i18n="btn_search">🔍 Buscar</button>
+      </div>
+      <div id="lang-menu" class="lang-menu" aria-hidden="true">
+        <button type="button" data-lang="es">ES – Español</button>
+        <button type="button" data-lang="en">EN – English</button>
+        <button type="button" data-lang="pt">PT – Português</button>
+        <button type="button" data-lang="fr">FR – Français</button>
+        <button type="button" data-lang="arn">ARN – Mapudungun</button>
+      </div>
+    </div>
+  </header>
+
+  <main id="inicio" class="main-content">
+    <section class="hero" aria-labelledby="hero-title">
+      <div class="hero-text">
+        <h1 id="hero-title" data-i18n="hero_title">
+          Autismo en la Familia
+        </h1>
+        <p data-i18n="hero_intro">
+          Este sitio reúne información legal actualizada de Chile, materiales para familias, escuelas,
+          equipos de salud, instituciones y estudiantes de distintas carreras. Todo con herramientas
+          inclusivas y recursos 3D · AR · VR pensados para comprender el autismo desde la neurodiversidad
+          y el respeto.
+        </p>
+        <div class="hero-actions">
+          <a class="btn primary" href="sections/familias.html" data-i18n="hero_btn_family">
+            👨‍👩‍👧‍👦 Soy familia
+          </a>
+          <a class="btn secondary" href="legal/index.html" data-i18n="hero_btn_legal">
+            ⚖️ Ver marco legal
+          </a>
+          <a class="btn ghost" href="sections/recursos-3d-ar-vr.html" data-i18n="hero_btn_xr">
+            🧠 Explorar XR 3D/AR/VR
+          </a>
+        </div>
+      </div>
+      <div class="hero-visual">
+        <model-viewer src="assets/models/aula_inclusiva.glb"
+                      alt="Escena 3D de un aula inclusiva imaginaria"
+                      ar ar-modes="webxr quick-look"
+                      camera-controls
+                      disable-zoom
+                      exposure="0.9"
+                      style="width:100%;height:260px;border-radius:1.5rem;">
+        </model-viewer>
+        <p class="hero-caption" data-i18n="hero_caption">
+          Vista 3D simbólica de un aula inclusiva. Puedes reemplazar este modelo por uno propio
+          en assets/models/aula_inclusiva.glb.
+        </p>
+      </div>
+    </section>
+
+    <div class="nav-section-wrapper" aria-label="Navegación principal">
+      <nav class="nav-section">
+        <a href="#inicio" data-i18n="nav_home">🏠 Inicio</a>
+        <a href="sections/familias.html" data-i18n="nav_familias">👨‍👩‍👧‍👦 Familias</a>
+        <a href="sections/educacion.html" data-i18n="nav_educacion">🏫 Educación</a>
+        <a href="sections/salud.html" data-i18n="nav_salud">⚕️ Salud</a>
+        <a href="sections/instituciones.html" data-i18n="nav_instituciones">🏛️ Instituciones</a>
+        <a href="sections/estudiantes.html" data-i18n="nav_estudiantes">🎓 Estudiantes</a>
+        <a href="#agrupaciones" data-i18n="nav_agrup">🤝 Agrupaciones</a>
+        <a href="legal/index.html" data-i18n="nav_legal">⚖️ Marco legal</a>
+        <a href="sections/recursos-3d-ar-vr.html" data-i18n="nav_xr">🧠 XR 3D/AR/VR</a>
+      </nav>
+    </div>
+
+    <section class="grid-section" aria-labelledby="targets-title">
+      <h2 id="targets-title" data-i18n="targets_title">¿Para quién es este sitio?</h2>
+      <div class="card-grid">
+        <article class="card">
+          <h3 data-i18n="card_family_title">👨‍👩‍👧‍👦 Familias</h3>
+          <p data-i18n="card_family_body">
+            Lenguaje simple, pasos concretos y plantillas descargables para acompañar a niños, niñas,
+            jóvenes y personas adultas autistas en el hogar.
+          </p>
+          <a href="sections/familias.html" class="card-link" data-i18n="card_family_link">
+            Ver herramientas para familias →
+          </a>
+        </article>
+        <article class="card">
+          <h3 data-i18n="card_edu_title">🏫 Educación</h3>
+          <p data-i18n="card_edu_body">
+            Apoyos para aulas regulares, PIE, equipos directivos y asistentes de la educación:
+            ajustes, ejemplos de planes de manejo y sugerencias de trabajo colaborativo.
+          </p>
+          <a href="sections/educacion.html" class="card-link" data-i18n="card_edu_link">
+            Ver recursos educativos →
+          </a>
+        </article>
+        <article class="card">
+          <h3 data-i18n="card_health_title">⚕️ Salud</h3>
+          <p data-i18n="card_health_body">
+            Síntesis de protocolos de salud, comunicación con la familia y consideraciones
+            para contextos de atención respetuosa y regulada sensorialmente.
+          </p>
+          <a href="sections/salud.html" class="card-link" data-i18n="card_health_link">
+            Ver orientaciones en salud →
+          </a>
+        </article>
+        <article class="card">
+          <h3 data-i18n="card_inst_title">🏛️ Instituciones y agrupaciones</h3>
+          <p data-i18n="card_inst_body">
+            Ideas para protocolos internos, señaléticas amigables, accesibilidad comunicacional
+            y trabajo con organizaciones de la sociedad civil.
+          </p>
+          <a href="sections/instituciones.html" class="card-link" data-i18n="card_inst_link">
+            Ver ideas institucionales →
+          </a>
+        </article>
+        <article class="card">
+          <h3 data-i18n="card_students_title">🎓 Estudiantes y carreras</h3>
+          <p data-i18n="card_students_body">
+            Material para estudiantes de pedagogía, salud, trabajo social, informática y otras carreras
+            interesadas en diseñar apoyos inclusivos.
+          </p>
+          <a href="sections/estudiantes.html" class="card-link" data-i18n="card_students_link">
+            Ver recursos para formación →
+          </a>
+        </article>
+        <article class="card">
+          <h3 data-i18n="card_legal_title">⚖️ Marco legal actualizado</h3>
+          <p data-i18n="card_legal_body">
+            Resumen comentado de la Ley TEA 21.545, Ley 20.422, circulares Mineduc y orientaciones MINSAL,
+            con enlaces directos a los documentos oficiales.
+          </p>
+          <a href="legal/index.html" class="card-link" data-i18n="card_legal_link">
+            Ir a Marco legal →
+          </a>
+        </article>
+      </div>
+    </section>
+
+    <section class="xr-section" aria-labelledby="xr-title">
+      <h2 id="xr-title" data-i18n="xr_title">Recursos 3D · AR · VR para comprender y sensibilizar</h2>
+      <p data-i18n="xr_body">
+        Los recursos inmersivos pueden apoyar la comprensión del entorno sensorial,
+        la sobrecarga, las ayudas visuales y la organización del espacio.
+      </p>
+      <div class="xr-buttons">
+        <a class="btn primary" href="sections/recursos-3d-ar-vr.html#viewer3d" data-i18n="xr_btn_3d">👁️ 3D</a>
+        <a class="btn secondary" href="sections/recursos-3d-ar-vr.html#viewerAR" data-i18n="xr_btn_ar">📱 AR</a>
+        <a class="btn ghost" href="sections/recursos-3d-ar-vr.html#viewerVR" data-i18n="xr_btn_vr">🥽 VR</a>
+      </div>
+    </section>
+
+    <section id="agrupaciones" class="agrup-section" aria-labelledby="agrup_title">
+      <h2 id="agrup_title" data-i18n="agrup_title">🤝 Agrupaciones de apoyo en Ñuble y Chile</h2>
+      <p data-i18n="agrup_intro">
+        Este espacio está pensado para visibilizar agrupaciones, fundaciones y redes de familias vinculadas al autismo,
+        partiendo por la Región de Ñuble y luego ampliando a otras regiones de Chile. Los nombres son ejemplos que
+        puedes adaptar con organizaciones reales de tu territorio.
+      </p>
+      <div class="card-grid">
+        <article class="card">
+          <h3 data-i18n="agrup_nuble_title">🤝 Redes familiares – Ñuble</h3>
+          <p data-i18n="agrup_nuble_body">
+            Espacio para registrar agrupaciones de familias y organizaciones locales de la Región de Ñuble
+            (por ejemplo, Chillán, San Nicolás, San Carlos, Cobquecura, Quirihue). Se sugiere incluir: nombre,
+            datos de contacto, tipo de apoyo que ofrecen y canales de comunicación.
+          </p>
+        </article>
+        <article class="card">
+          <h3 data-i18n="agrup_chile_title">🇨🇱 Agrupaciones nacionales</h3>
+          <p data-i18n="agrup_chile_body">
+            Aquí puedes listar fundaciones, corporaciones y redes nacionales que trabajen en autismo y neurodiversidad
+            (por ejemplo, organizaciones con presencia en varias regiones). Se recomienda indicar si entregan apoyo
+            jurídico, psicoeducativo, comunitario o de acompañamiento entre pares.
+          </p>
+        </article>
+        <article class="card">
+          <h3 data-i18n="agrup_call_title">📝 Cómo proponer una agrupación</h3>
+          <p data-i18n="agrup_call_body">
+            Puedes definir un formulario para que las propias agrupaciones envíen sus datos y autoricen su publicación
+            en este sitio. Así mantendrás la información actualizada y con consentimiento explícito.
+          </p>
+        </article>
+      </div>
+    </section>
+
+
+  </main>
+
+ <div class="footer-bar">
+    <div class="logo"><img src="assets/logo.svg" alt="Neotech EduLab" class="logo-img" onerror="this.style.display='none'">
+      <div><strong>© <strong>Neotech EduLab</strong> - Educación Inmersiva</div>
+      <small>🛠️Prohibida su copia y/o reproducción</small>
+    </div>
+
+  <script src="assets/js/main.js"></script>
+</body>
+</html>

@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title data-i18n="xr_page_title">🧠 Recursos 3D · AR · VR – Autismo en la Familia</title>
+  <link rel="stylesheet" href="../assets/css/style.css" />
+  <script type="module" src="https://unpkg.com/@google/model-viewer/dist/model-viewer.min.js"></script>
+</head>
+<body class="theme-dark">
+  <header class="subpage-header">
+    <a class="back-link" href="../index.html" data-i18n="back_link">← Volver al inicio</a>
+    <h1 data-i18n="xr_page_title">🧠 Recursos 3D · AR · VR – Autismo en la Familia</h1>
+    <p data-i18n="xr_page_intro">
+      Estos visores son un ejemplo de cómo integrar 3D, realidad aumentada (AR) y realidad virtual (VR)
+      para sensibilizar sobre el autismo y diseñar entornos más comprensibles.
+    </p>
+  </header>
+  <main class="subpage-main xr-main">
+    <section id="viewer3d" class="xr-block">
+      <h2 data-i18n="xr_3d_title">👁️ Visor 3D de aula inclusiva</h2>
+      <p data-i18n="xr_3d_body">
+        Un modelo 3D simbólico de un aula organizada con apoyos visuales, zonas de calma y señalética clara.
+      </p>
+      <model-viewer src="../assets/models/aula_inclusiva.glb"
+                    alt="Modelo 3D de un aula inclusiva"
+                    camera-controls
+                    interaction-prompt="auto"
+                    disable-zoom
+                    exposure="1.0"
+                    style="width:100%;max-width:640px;height:320px;border-radius:1.5rem;">
+      </model-viewer>
+    </section>
+
+    <section id="viewerAR" class="xr-block">
+      <h2 data-i18n="xr_ar_title">📱 Experiencia AR: señalética amigable</h2>
+      <p data-i18n="xr_ar_body">
+        Usa el modelo como base para diseñar señaléticas en AR que guíen a estudiantes y familias dentro de un establecimiento.
+      </p>
+      <model-viewer src="../assets/models/senal_autismo.glb"
+                    alt="Modelo 3D de una señal informativa amigable"
+                    ar
+                    ar-modes="webxr quick-look"
+                    camera-controls
+                    style="width:100%;max-width:640px;height:320px;border-radius:1.5rem;">
+      </model-viewer>
+      <p class="note" data-i18n="xr_ar_note">
+        Reemplaza assets/models/senal_autismo.glb por tu propio modelo de señal o pictograma.
+      </p>
+    </section>
+
+    <section id="viewerVR" class="xr-block">
+      <h2 data-i18n="xr_vr_title">🥽 Escena VR: entorno sensorial regulado</h2>
+      <p data-i18n="xr_vr_body">
+        Aquí puedes conectar con una experiencia VR externa que muestre un espacio diseñado para reducir la sobrecarga sensorial.
+      </p>
+      <a class="btn primary" href="#" aria-disabled="true" data-i18n="xr_vr_button">
+        🥽 Abrir escena VR (pendiente de configurar)
+      </a>
+      <p class="note" data-i18n="xr_vr_note">
+        Reemplaza este enlace por la URL de tu experiencia VR (tour 360° o escena en otra plataforma).
+      </p>
+    </section>
+  </main>
+  <footer class="site-footer">
+    <p data-i18n="footer_text">
+      🧩 Autismo en la Familia – Chile · Repositorio educativo abierto.
+    </p>
+  </footer>
+  <script src="../assets/js/main.js"></script>
+</body>
+</html>
